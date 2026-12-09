@@ -1,0 +1,40 @@
+{
+  "source": "https://huggingface.co/datasets/Advaith1612/INDIC_SENTIMENT/resolve/main/data/train-00000-of-00001.parquet",
+  "source_revision": "main",
+  "total_samples": 50000,
+  "languages": {
+    "bn": 2414,
+    "gu": 4615,
+    "hi": 1705,
+    "kn": 19929,
+    "ml": 835,
+    "mr": 9824,
+    "pa": 1252,
+    "ta": 7738,
+    "te": 1688
+  },
+  "labels": {
+    "negative": 17835,
+    "neutral": 9976,
+    "positive": 22189
+  },
+  "splits": {
+    "train": 40000,
+    "validation": 5000,
+    "test": 5000
+  },
+  "missing_values": 0,
+  "duplicate_values": 0,
+  "excluded_source_rows": {
+    "unsupported_or_ambiguous_language": 966,
+    "duplicates": 3203,
+    "missing_values": 1
+  },
+  "fields": [
+    "id",
+    "text",
+    "language",
+    "label",
+    "split"
+  ]
+}

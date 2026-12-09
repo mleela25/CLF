@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SentimentSample",
+  "type": "object",
+  "required": ["datasetId", "id", "text", "language", "label", "split"],
+  "properties": {
+    "datasetId": { "type": "string" },
+    "id": { "type": "string" },
+    "text": { "type": "string", "minLength": 1 },
+    "language": { "enum": ["hi", "ta", "te", "bn", "mr", "gu", "kn", "ml", "pa"] },
+    "label": { "enum": ["positive", "negative", "neutral"] },
+    "split": { "enum": ["train", "validation", "test"] }
+  }
+}

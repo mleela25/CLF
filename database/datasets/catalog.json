@@ -1,0 +1,28 @@
+{
+  "datasets": {
+    "bias": {
+      "status": "source_required",
+      "record_fields": ["id", "text", "language", "protected_attribute", "protected_group", "label", "source"],
+      "source": null,
+      "note": "Add a licensed, documented bias-labelled Indian-language corpus before computing bias results."
+    },
+    "fairness": {
+      "status": "derived_from_evaluated_predictions",
+      "record_fields": ["id", "language", "gold_label", "predicted_label", "split", "model", "source"],
+      "source": "database/datasets/processed/sentiment_50000.jsonl",
+      "note": "Fairness records must be produced from real model predictions, never hard-coded."
+    },
+    "audio_to_text": {
+      "status": "source_required",
+      "record_fields": ["id", "audio_path", "language", "transcript", "duration_seconds", "source"],
+      "source": "https://commonvoice.mozilla.org/en/datasets",
+      "note": "Use licensed Common Voice audio and retain the source clip identifier."
+    },
+    "video_to_text": {
+      "status": "source_required",
+      "record_fields": ["id", "video_path", "language", "transcript", "segments", "source"],
+      "source": null,
+      "note": "Use videos for which the project has permission and store transcript provenance."
+    }
+  }
+}

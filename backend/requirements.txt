@@ -1,0 +1,40 @@
+# ==============================================================================
+#  Backend requirements — Cross-Lingual Fairness Audit Platform
+#  Python 3.12+ — install with:  pip install -r requirements.txt
+# ==============================================================================
+
+# ----------- Web framework ---------------------------------------------------
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+pydantic-settings==2.5.2
+email-validator==2.2.0
+python-dotenv==1.0.1
+python-multipart==0.0.20
+orjson==3.10.8
+httpx==0.27.2
+
+# ----------- NLP / translation / text processing ----------------------------
+langdetect==1.0.9
+deep-translator==1.11.4
+vaderSentiment==3.3.2
+beautifulsoup4==4.12.3
+lxml==5.3.0
+pyarrow==14.0.2
+
+# ----------- Auth & security -------------------------------------------------
+PyJWT==2.9.0
+bcrypt==4.2.0
+
+# ----------- Database drivers ------------------------------------------------
+motor==3.5.1                          # Async MongoDB
+pymongo==4.9.2                        # Compatible with Motor 3.5.1
+neo4j==5.23.1                         # Neo4j driver
+chromadb==0.5.5                       # Vector DB (GraphRAG)
+
+# ----------- Speech & video AI ----------------------------------------------
+faster-whisper==1.0.3
+deepface==0.0.93
+opencv-python-headless==4.10.0.84
+ffmpeg-python==0.2.0
+youtube-transcript-api==1.0.3
